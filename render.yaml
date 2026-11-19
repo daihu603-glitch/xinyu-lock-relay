@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: xinyu-lock-relay
+    runtime: python
+    plan: free
+    buildCommand: python -m py_compile relay.py
+    startCommand: python -u relay.py --host 0.0.0.0 --port $PORT --database /tmp/lock-events.sqlite3
+    healthCheckPath: /healthz
+    envVars:
+      - key: XINYU_DEVICE_TOKEN
+        sync: false
+      - key: XINYU_APP_TOKEN
+        sync: false
+
