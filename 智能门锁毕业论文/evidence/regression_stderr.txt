@@ -1,0 +1,23 @@
+test_empty (test_relay_notifications.RelayNotificationTests.test_empty) ... ok
+test_filter_and_first_cursor (test_relay_notifications.RelayNotificationTests.test_filter_and_first_cursor) ... ok
+test_invalid_event_is_rejected (test_relay_notifications.RelayNotificationTests.test_invalid_event_is_rejected) ... ok
+test_pagination_and_deduplication (test_relay_notifications.RelayNotificationTests.test_pagination_and_deduplication) ... ok
+test_same_sequence_from_another_source_is_distinct (test_relay_notifications.RelayNotificationTests.test_same_sequence_from_another_source_is_distinct) ... ok
+test_explicit_port_overrides_environment (test_relay_render.RenderStartupTests.test_explicit_port_overrides_environment) ... ok
+test_local_default_remains_loopback (test_relay_render.RenderStartupTests.test_local_default_remains_loopback) ... ok
+test_render_port_and_explicit_all_interfaces (test_relay_render.RenderStartupTests.test_render_port_and_explicit_all_interfaces) ... ok
+test_busy_expired_and_lockout (test_remote_console.RemoteConsoleTests.test_busy_expired_and_lockout) ... ok
+test_device_pin_denial_is_shown (test_remote_console.RemoteConsoleTests.test_device_pin_denial_is_shown) ... ok
+test_device_token_cannot_submit_app_unlock (test_remote_console.RemoteConsoleTests.test_device_token_cannot_submit_app_unlock) ... ok
+test_health_check_needs_no_unlock_credentials (test_remote_console.RemoteConsoleTests.test_health_check_needs_no_unlock_credentials) ... ok
+test_https_origin_and_credentials_validation (test_remote_console.RemoteConsoleTests.test_https_origin_and_credentials_validation) ... ok
+test_lost_submission_reply_polls_same_request_without_replay (test_remote_console.RemoteConsoleTests.test_lost_submission_reply_polls_same_request_without_replay) ... ok
+test_missing_device_result_never_claims_success (test_remote_console.RemoteConsoleTests.test_missing_device_result_never_claims_success) ... ok
+test_offline_and_invalid_app_token_are_rejected (test_remote_console.RemoteConsoleTests.test_offline_and_invalid_app_token_are_rejected) ... ok
+test_online_and_success_with_actual_relay_http (test_remote_console.RemoteConsoleTests.test_online_and_success_with_actual_relay_http) ... ok
+test_public_https_uses_verified_context_and_closes_connection (test_remote_console.RemoteConsoleTests.test_public_https_uses_verified_context_and_closes_connection) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 5.324s
+
+OK

@@ -1,0 +1,265 @@
+{
+  "updated_on": "2026-11-20",
+  "data_policy": "源码设定、厂商标称、文件测量和实物测试分别标注；不从超时推算平均响应",
+  "source_checks": {
+    "RFID SPI默认频率": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\managed_components\\abobija__rc522\\src\\driver\\rc522_spi.c",
+      "line": 49,
+      "matched": "clock_speed_hz = 5000000",
+      "sha256": "7b446c42283231f0479047b2bb0bb63803b1f93d015cd0dff39eb1b8ca25a435"
+    },
+    "RFID默认轮询间隔": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\managed_components\\abobija__rc522\\internal\\rc522_types_internal.h",
+      "line": 17,
+      "matched": "RC522_POLL_INTERVAL_MS_DEFAULT (120)",
+      "sha256": "a86e4dbb608c1ccbc381926710031799a03c806a71508d878cf9829b934bb41c"
+    },
+    "RFID UID长度": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\rfid_app.c",
+      "line": 27,
+      "matched": "uid->length != 4 && uid->length != 7 && uid->length != 10",
+      "sha256": "6f173a99e18448629ec93ed5a3f39014acdebc63646c7defe333d2a762e2af92"
+    },
+    "卡容量": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\inc\\lock_store.h",
+      "line": 8,
+      "matched": "LOCK_CARD_CAPACITY 32",
+      "sha256": "36c24a8fedb15bedb42503b95aed9cf0f2dc8416d316599375d2e67b114af530"
+    },
+    "日志容量": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\inc\\lock_store.h",
+      "line": 33,
+      "matched": "LOCK_LOG_CAPACITY 64",
+      "sha256": "36c24a8fedb15bedb42503b95aed9cf0f2dc8416d316599375d2e67b114af530"
+    },
+    "指纹串口": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\inc\\pins.h",
+      "line": 36,
+      "matched": "FP_BAUD 57600",
+      "sha256": "211034a90c0a61c63d576c402f4318f29593a65af75219fe8c95d67c12e6651e"
+    },
+    "指纹在位等待": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\biometric.c",
+      "line": 20,
+      "matched": "deadline = esp_timer_get_time() + 8000000LL",
+      "sha256": "9dc717eab4ded7bb2d6b6848b94fffe8d20678f98d1c7e9c42840a0637b01c5d"
+    },
+    "指纹匹配等待": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\biometric.c",
+      "line": 27,
+      "matched": "fpm383c_match_sync(&result, 10000)",
+      "sha256": "9dc717eab4ded7bb2d6b6848b94fffe8d20678f98d1c7e9c42840a0637b01c5d"
+    },
+    "指纹采集轮询": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\biometric.c",
+      "line": 31,
+      "matched": "vTaskDelay(pdMS_TO_TICKS(100))",
+      "sha256": "9dc717eab4ded7bb2d6b6848b94fffe8d20678f98d1c7e9c42840a0637b01c5d"
+    },
+    "指纹录入采样": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\fpm383c.c",
+      "line": 402,
+      "matched": "args[] = {1, 3, 0xFF, 0xFF}",
+      "sha256": "1b992804e0b84d6b1a80294da628fb3ed7cab21d168706edf98ac0a18b0b6ff2"
+    },
+    "人脸串口": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\inc\\pins.h",
+      "line": 42,
+      "matched": "FM_BAUD 115200",
+      "sha256": "211034a90c0a61c63d576c402f4318f29593a65af75219fe8c95d67c12e6651e"
+    },
+    "人脸模块识别期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\fm225.c",
+      "line": 16,
+      "matched": "FACE_TIMEOUT_SECONDS 10",
+      "sha256": "6c56280d3161993e3d85f1e57a1c94466a9672589ca96dfd2ce77e93654d05ea"
+    },
+    "人脸模块接收期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\fm225.c",
+      "line": 61,
+      "matched": "(FACE_TIMEOUT_SECONDS + 2) * 1000000LL",
+      "sha256": "6c56280d3161993e3d85f1e57a1c94466a9672589ca96dfd2ce77e93654d05ea"
+    },
+    "密码失败限制": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\app_fsm.c",
+      "line": 25,
+      "matched": "MAX_PIN_FAILURES 5",
+      "sha256": "c5741f312f0d045571050ff74696cf9e5e17b9184deef0d10457ff10cb9e1070"
+    },
+    "密码锁定": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\app_fsm.c",
+      "line": 26,
+      "matched": "LOCKOUT_US 30000000LL",
+      "sha256": "c5741f312f0d045571050ff74696cf9e5e17b9184deef0d10457ff10cb9e1070"
+    },
+    "管理员会话": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\app_fsm.c",
+      "line": 27,
+      "matched": "ADMIN_IDLE_US 60000000LL",
+      "sha256": "c5741f312f0d045571050ff74696cf9e5e17b9184deef0d10457ff10cb9e1070"
+    },
+    "业务租约": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\phone_service.c",
+      "line": 7,
+      "matched": "POLL_LEASE_US 12000000LL",
+      "sha256": "6c8c0f3ed872ee09d635704d072078c50fa6556479b121d13fc39278c13a606e"
+    },
+    "业务总期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\phone_service.c",
+      "line": 8,
+      "matched": "OPERATION_LIMIT_US 75000000LL",
+      "sha256": "6c8c0f3ed872ee09d635704d072078c50fa6556479b121d13fc39278c13a606e"
+    },
+    "舵机开锁角": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\servo.c",
+      "line": 23,
+      "matched": "iot_servo_write_angle(s_servo, 90)",
+      "sha256": "769c9880175d012e89bc60cfc3525d13509c015e794591cbd3cd68706dbdeb5c"
+    },
+    "舵机保持": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\ESP32-S3\\main\\src\\lock_action.c",
+      "line": 22,
+      "matched": "vTaskDelay(pdMS_TO_TICKS(3000))",
+      "sha256": "650ab47e9cb3c09f604c78fb238024131b35895e4a9a4777d6d0520117b646f7"
+    },
+    "APP版本": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\Build-Android.ps1",
+      "line": 54,
+      "matched": "--version-code 144 --version-name 1.4.4 --min-sdk-version 31 --target-sdk-version 35",
+      "sha256": "e154a3ec84ed278e4dad95c2fdff66f6bf6fa7fd04ffbc104011c53a2c1de12c"
+    },
+    "特征维度": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\FaceModels.java",
+      "line": 22,
+      "matched": "FEATURES = 128",
+      "sha256": "3e960e68930a6aa686ddd4094d831d8228b47584c951e89978dc2d698073642d"
+    },
+    "匹配阈值": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\FaceModels.java",
+      "line": 23,
+      "matched": "MATCH = 0.50f",
+      "sha256": "3e960e68930a6aa686ddd4094d831d8228b47584c951e89978dc2d698073642d"
+    },
+    "检测输入": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\FaceModels.java",
+      "line": 24,
+      "matched": "DETECTION_SIZE = 640",
+      "sha256": "3e960e68930a6aa686ddd4094d831d8228b47584c951e89978dc2d698073642d"
+    },
+    "检测阈值": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\FaceModels.java",
+      "line": 82,
+      "matched": "score >= 0.83f",
+      "sha256": "3e960e68930a6aa686ddd4094d831d8228b47584c951e89978dc2d698073642d"
+    },
+    "活体阈值": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\FaceModels.java",
+      "line": 123,
+      "matched": "live >= .90",
+      "sha256": "3e960e68930a6aa686ddd4094d831d8228b47584c951e89978dc2d698073642d"
+    },
+    "人脸采集期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\PhoneFaceCamera.java",
+      "line": 183,
+      "matched": "deadline = SystemClock.elapsedRealtime() + 25000",
+      "sha256": "8f81c7fa3be5d6eb621f12c5764faefb4a10c18bef8bcee3930bf641395a2cc4"
+    },
+    "人脸再次采集间隔": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\PhoneFaceCamera.java",
+      "line": 326,
+      "matched": "capture(current, attempt), 300",
+      "sha256": "8f81c7fa3be5d6eb621f12c5764faefb4a10c18bef8bcee3930bf641395a2cc4"
+    },
+    "APP连接超时": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\NetworkUnlock.java",
+      "line": 290,
+      "matched": "setConnectTimeout(3500)",
+      "sha256": "f4179b2e7c982ee576990a3b6ab8accdd302fe7fb377a1c5492113680e71b6c6"
+    },
+    "APP远程查询间隔": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\NetworkUnlock.java",
+      "line": 263,
+      "matched": "Thread.sleep(650)",
+      "sha256": "f4179b2e7c982ee576990a3b6ab8accdd302fe7fb377a1c5492113680e71b6c6"
+    },
+    "APP远程等待窗口": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Android\\src\\main\\java\\cn\\xinyu\\lock\\NetworkUnlock.java",
+      "line": 249,
+      "matched": "deadline = SystemClock.elapsedRealtime() + 19000",
+      "sha256": "f4179b2e7c982ee576990a3b6ab8accdd302fe7fb377a1c5492113680e71b6c6"
+    },
+    "电脑局域网超时": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\lock_console.pyw",
+      "line": 61,
+      "matched": "HTTPSConnection(address, 8443, timeout=12",
+      "sha256": "b0c3bed0463c682f918015b56185153fff6b6ed8355b3fa69c057e96748bb04e"
+    },
+    "电脑界面队列检查": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\lock_console.pyw",
+      "line": 125,
+      "matched": "remote.after(100, poll)",
+      "sha256": "b0c3bed0463c682f918015b56185153fff6b6ed8355b3fa69c057e96748bb04e"
+    },
+    "电脑公网单次超时": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\remote_client.py",
+      "line": 36,
+      "matched": "port or 443, timeout=3.5",
+      "sha256": "29e0df3f7f63a5cfdafd1e7e657976cc201d46a5f80ba1c8a868eef2c7f5cea1"
+    },
+    "电脑公网查询间隔": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\remote_client.py",
+      "line": 118,
+      "matched": "time.sleep(0.65)",
+      "sha256": "29e0df3f7f63a5cfdafd1e7e657976cc201d46a5f80ba1c8a868eef2c7f5cea1"
+    },
+    "电脑公网等待窗口": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\remote_client.py",
+      "line": 103,
+      "matched": "deadline = time.monotonic() + 19",
+      "sha256": "29e0df3f7f63a5cfdafd1e7e657976cc201d46a5f80ba1c8a868eef2c7f5cea1"
+    },
+    "电脑响应体上限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\remote_client.py",
+      "line": 46,
+      "matched": "len(data) > 16384",
+      "sha256": "29e0df3f7f63a5cfdafd1e7e657976cc201d46a5f80ba1c8a868eef2c7f5cea1"
+    },
+    "服务领取期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Remote\\relay.py",
+      "line": 17,
+      "matched": "CLAIM_SECONDS = 5",
+      "sha256": "2248306ab8a50b48a17f6803d051aa09715efb85687205ad43c4c2209e028895"
+    },
+    "服务结果期限": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Remote\\relay.py",
+      "line": 18,
+      "matched": "RESULT_SECONDS = 18",
+      "sha256": "2248306ab8a50b48a17f6803d051aa09715efb85687205ad43c4c2209e028895"
+    },
+    "服务任务保留": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Remote\\relay.py",
+      "line": 19,
+      "matched": "KEEP_SECONDS = 90",
+      "sha256": "2248306ab8a50b48a17f6803d051aa09715efb85687205ad43c4c2209e028895"
+    },
+    "在线判定": {
+      "file": "C:\\Users\\m1332\\Desktop\\xinyu\\Lock\\Source_code\\Remote\\relay.py",
+      "line": 179,
+      "matched": "now - self.last_poll > 7",
+      "sha256": "2248306ab8a50b48a17f6803d051aa09715efb85687205ad43c4c2209e028895"
+    },
+    "RFID射频载波": {
+      "url": "https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf",
+      "reference": "NXP MFRC522 Rev.3.9, 27 April 2016, TX1/TX2及RF定义",
+      "value": "13.56 MHz",
+      "type": "厂商标称参数，未对实物测量",
+      "checked_on": "2026-11-20"
+    }
+  },
+  "evidence_batch": "2026-11-20T10:17:58.591400+08:00",
+  "current_device": {
+    "firmware_flashed": false,
+    "wifi_provisioned": false,
+    "source": "用户于2026-11-20明确确认；上位机截图显示远程离线"
+  }
+}

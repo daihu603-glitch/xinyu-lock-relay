@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-11-20T10:17:58.591400+08:00",
+  "physical_board_tested": false,
+  "phone_end_to_end_tested": false,
+  "regression_exit_code": 0,
+  "test_groups": {
+    "fm225": 8,
+    "app_fsm": 10,
+    "cloud_notifications": 5,
+    "relay_and_remote_client": 18
+  },
+  "archive_crc_bad_member": null,
+  "manifest_files": 6913,
+  "manifest_mismatches": [],
+  "firmware_bytes": 1372464,
+  "firmware_sha256": "4bfdd5b8354f0613a840886c521b46fb48b885d18c2d09eaac2daee07a1478b8",
+  "apk_bytes": 87709405,
+  "archive_bytes": 209728643,
+  "archive_sha256": "43ca5af41159fb13fb633af3bc179692931e448b4f3fd28bdaa525404ce163b7",
+  "app_partition_bytes": 4194304,
+  "app_partition_percent": 32.72209167480469,
+  "generic_config": {
+    "LOCK_RELAY_URL": true,
+    "LOCK_RELAY_TOKEN": true
+  },
+  "healthz": {
+    "status": 200,
+    "body": "ok"
+  }
+}

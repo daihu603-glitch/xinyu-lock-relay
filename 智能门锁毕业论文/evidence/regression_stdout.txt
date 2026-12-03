@@ -1,0 +1,4 @@
+fm225: 8 tests passed
+app_fsm: 10 tests passed
+cloud_notifications: 5 tests passed
+All host and relay regression tests passed.
