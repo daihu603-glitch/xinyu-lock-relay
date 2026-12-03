@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    {
+      "gpio": 8,
+      "code": "MISSING_PULLUP",
+      "message": "GPIO8 (i2c) requires external pull-up (4.7k recommended). Internal ~45k is too weak.",
+      "severity": "warning"
+    },
+    {
+      "gpio": 41,
+      "code": "MISSING_PULLUP",
+      "message": "GPIO41 (i2c) requires external pull-up (4.7k recommended). Internal ~45k is too weak.",
+      "severity": "warning"
+    },
+    {
+      "gpio": 43,
+      "code": "PERIPHERAL_GROUP",
+      "message": "GPIO43 is the UART0 TX pin (USB serial) on esp32s3. Using it for peripherals may interfere with flashing and serial monitor.",
+      "severity": "warning"
+    },
+    {
+      "gpio": 44,
+      "code": "PERIPHERAL_GROUP",
+      "message": "GPIO44 is the UART0 RX pin (USB serial) on esp32s3. Using it for peripherals may interfere with flashing and serial monitor.",
+      "severity": "warning"
+    }
+  ],
+  "summary": {
+    "total_pins": 26,
+    "errors": 0,
+    "warnings": 4,
+    "current_draw_ma": 105.0
+  }
+}

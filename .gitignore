@@ -1,0 +1,62 @@
+# ===== 敏感信息：公开仓库禁止上传 =====
+# ESP-IDF sdkconfig 内含 WiFi SSID 与密码
+sdkconfig
+sdkconfig.old
+sdkconfig.ci.*
+# 私钥与签名证书（公钥 *-public.pem / *-cert.pem 允许上传）
+*-key.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.xml
+lan-address.txt
+.env
+.env.*
+
+# ===== 构建产物与中间文件 =====
+build/
+build-*/
+.build/
+managed_components/
+node_modules/
+__pycache__/
+*.py[cod]
+*.o
+*.obj
+*.a
+*.so
+*.elf
+*.map
+*.d
+.gradle/
+local.properties
+*.log
+emulator-*.log
+
+# ===== 第三方二进制依赖 =====
+*.aar
+*.jar
+
+# ===== 大体积媒体与安装包 =====
+*.mp4
+*.avi
+*.mov
+*.apk
+/lock-backup-20261115-212418.zip
+
+# ===== Office 临时锁文件 =====
+~$*
+.~lock.*
+
+# ===== 系统与编辑器 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+
+# ===== 嵌套仓库的本地备份目录 =====
+senyu-data/
+verification-local/

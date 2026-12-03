@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">心宇门锁管理</string>
+    <style name="LockTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#62D6B3</item>
+        <item name="android:windowBackground">#0B121B</item>
+        <item name="android:statusBarColor">#0B121B</item>
+        <item name="android:navigationBarColor">#0B121B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
+

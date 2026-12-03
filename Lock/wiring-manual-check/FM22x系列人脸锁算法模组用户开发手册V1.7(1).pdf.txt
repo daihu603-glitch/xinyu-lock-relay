@@ -1,0 +1,1620 @@
+
+=== PDF PAGE 1 ===
+
+
+=== PDF PAGE 2 ===
+                                             
+1 
+声明 
+本文件包涵的内容是深圳市海凌科电子有限公司（以下简称海凌科）私有信息，在未获得我司正式许
+可的情况下，第三方不得使用或随意泄露，任何在没有授权、特殊条件、限制或告知的情况下对此信息的
+复制和擅自修改都是侵权行为。 
+在任何时间，无需告知任何方的情况下，我司有权对本公司产品和服务进行更改、添加、删除、改进
+以及其它任何变更。在对本公司产品的使用中，我司不背负任何责任或义务；而第三方在使用中则不得侵
+害任何专利或其它知识产权。 
+所有产品的售出都受制于本公司在定购承认书里的销售条款和条件。本公司利用测试、工具、质量控
+制等技术手段来支持产品的相关性能符合所需规格的一定程度的保证。除了明确的政府书面要求外，没必
+要执行每款产品的所有参数测试。如因客户使用不当造成的产品损坏或无法正常使用，由客户自己承担责
+任。 
+除了海凌科的logo 设计，其它所有的商标或注册商标都是属于各自所有者所有。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+=== PDF PAGE 3 ===
+2 
+联系方式 
+深圳市海凌科电子有限公司
+ 
+地址：深圳市龙华区民治街道民乐社区星河WORLD二期E栋1705、1706、1709A
+ 
+总机：（0755）2315 2658  
+传真：（0755）2315 2658  
+网址：https://www.hlktech.com/
+ 
+
+
+=== PDF PAGE 4 ===
+3 
+版本 
+日期 
+修改内容 
+章节 
+修订人 
+内容 
+1.0 
+2021/5/14 
+All 
+ 
+初始版本 
+1.01 
+2021/8/3 
+3.3 
+ 
+修订3.3 1）示例 
+1.2 
+2021/8/24 
+4 
+ 
+增加结构说明  
+1.3 
+2021/9/17 
+5 
+ 
+增加固件升级、照片注册及错误码 
+1.4 
+2021/11/18 
+4 
+ 
+增加模组装配说明 
+1.5 
+2021/12/10 
+ 
+ 
+增加了技术参数和硬件接口定义等 
+1.6 
+2021/12/28 
+6 
+ 
+增加了SN 唯一序列号命令字 
+1.7 
+2022/4/28 
+6 
+ 
+增加了USB 传图设置指令组合 
+及纠正产品参数描述
+ 
+
+
+=== PDF PAGE 5 ===
+4 
+目录 
+声 明 .................................................................................................................................................................................. 1 
+联系方式 ........................................................................................................................................................................... 2 
+版本历史 ........................................................................................................................................................................... 3 
+目录 .................................................................................................................................................................................... 4 
+一、产品说明 ................................................................................................................................................................... 6 
+二、模组组成 ................................................................................................................................................................... 7 
+三、技术参数 ................................................................................................................................................................... 8 
+四、硬件接口 ................................................................................................................................................................... 9 
+(一) UART 接口 .................................................................................................................................................... 9 
+(二) USB 接口 ...................................................................................................................................................... 9 
+(三) 工作原理.................................................................................................................................................... 10 
+五、结构说明 ................................................................................................................................................................ 11 
+(一) 人脸识别主板外图 ................................................................................................................................... 11 
+(二) 尺寸图 ........................................................................................................................................................ 11 
+(三) 
+盖板的选择 ................................................................................................................................................ 11 
+(四) 盖板与摄像头模组..................................................................................................................................... 12 
+1.盖板与摄像头模组正贴安装 ................................................................................................................. 12 
+2.盖板与摄像头模组带倾角安装 ............................................................................................................ 12 
+3.摄像头的安装高度和倾斜角度 ............................................................................................................ 14 
+4.模组和支架的装配 ................................................................................................................................. 14 
+六、软件通信协议对接 ............................................................................................................................................... 15 
+(一) 通信协议.................................................................................................................................................... 15 
+1.通信消息格式 ........................................................................................................................................... 15 
+2.人脸锁算法模组消息接收(H>>M) ........................................................................................................ 15 
+3.人脸锁算法模组消息发送(M>>H) ........................................................................................................ 19 
+(二) 功能实现示例 ........................................................................................................................................... 26 
+
+
+=== PDF PAGE 6 ===
+5 
+1.主控接收消息流程 ................................................................................................................................... 26 
+2.一般消息处理流程 ................................................................................................................................... 27 
+3.上下电流程 ............................................................................................................................................... 27 
+4.录入人脸流程 ........................................................................................................................................... 28 
+5.录入说明 ................................................................................................................................................... 29 
+6.单帧录入 ................................................................................................................................................... 30 
+7.验证人脸流程 ........................................................................................................................................... 30 
+8.加密通信流程 ........................................................................................................................................... 31 
+(三) 补充说明.................................................................................................................................................... 32 
+1.MID_REPLY ............................................................................................................................................ 32 
+2.MID_NOTE ............................................................................................................................................. 33 
+3.MID_RESET ............................................................................................................................................ 34 
+4.MID_GETSTATUS ................................................................................................................................. 34 
+5.MID_VERIFY .......................................................................................................................................... 34 
+6.MID_ENROLL/MID_ENROLL_SINGLE ............................................................................................ 35 
+7.MID_ENROLL_ITG ................................................................................................................................ 36 
+8.MID_DELUSER ...................................................................................................................................... 37 
+9.MID_DELALL ......................................................................................................................................... 37 
+10.MID_GETUSERINFO ......................................................................................................................... 37 
+11.MID_ ENROLL_WITH_PHOTO ....................................................................................................... 37 
+12.MID_DEMOMODE ............................................................................................................................ 38 
+13.MID_GET_ALL_USERID .................................................................................................................... 38 
+ 
+
+
+=== PDF PAGE 7 ===
+6
+一、产品说明
+FM22x 红外+可见光双目人脸识别锁算法模组，基于我司金融级双目3D 活体检测算法及深度学习识
+别算法，搭载高像素的摄像头，在增强对环境光线的适应性和增强防伪能力的同时，提高了不同身高人群
+的易用性，以及扩大了识别角度，大大提升了用户的友好体验效果。
+FM22x 模组，具备启动速度快，动态功耗低的特点，能够有效提升智能锁使用时间。
+FM22x 模组基于红外+可见光摄像头，完成人脸活体检测、人脸捕捉、特征提取/比对及用户信息存
+储等功能，通过UART/USB 与第三方通信和视频传输，实现智能门锁的人脸识别功能。可见光摄像头同时
+输出视频影像，用于实现本地或远程猫眼功能。
+
+
+=== PDF PAGE 8 ===
+                                             
+7 
+二、 模组组成(下述文档以实验板展开说明)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+产品组成：由人脸算法主板+双目3D 摄像机/摄像头组成(模组大部分由这两部分组成)
+ 
+ 
+内嵌双目3D 活体检测算法和红外+可见光深度学习人脸识别算法，包括活体检测、人脸检测、特征
+提取、特征比对（包括一对一比对和一对多比对），支持注册用户、用户信息存储、删除用户信息等
+功能 
+
+
+=== PDF PAGE 9 ===
+8
+三、技术参数
+功能
+规格
+产品型号
+FM22x
+人脸算法
+支持深度学习可见光和红外人脸识别算法
+用户数量（人脸）
+100 人
+通过（识别）率（人脸）
+98.85%
+误识率（人脸）
+0.0001%
+识别角度（人脸）
+左右上下约20 度
+（同时支持多角度人脸录入，扩大识别范围）
+识别距离（人脸）
+30~120cm
+活体检测功能
+支持
+活体检测错误接受率（LDAFAR）≤1%
+活体检测错误拒绝率（LPFRR）
+≤1%
+视频功能
+支持USB 输出彩色视频
+通讯接口
+UART & USB
+通讯波特率（UART）
+115200（默认）
+供电电压
+5.5V~9.0V
+关断电流
+0uA
+工作温度
+-20°C ~ 60°C
+存储温度
+-30°C ~ 70°C
+相对湿度
+10% ~ 93% (不凝结)
+
+
+=== PDF PAGE 10 ===
+9
+四、硬件接口
+(一) UART 接口
+引脚号
+名称
+功能描述
+UART
+1
+GND
+地线
+2
+UART_RX
+模组UART 接收
+3
+UART_TX
+模组UART 发送
+4
+VCC
+电源正极5.5V~9V  ≥1A
+串口配置表
+配置项
+说明
+波特率
+默认115200
+硬件/软件流控制
+不使用
+数据位
+8
+停止位
+1
+奇偶校验位
+不使用
+信号电平
+3.3V
+*模组使用注意事项：在模组没有上电时，如果模组的UART 信号与外部设备有连接时，需要将外部
+设备与模组连接的UART 接口信号设置为低电平。
+(二)
+USB 接口
+引脚号
+名称
+功能描述
+USB
+１
+GND
+地线
+２
+DP
+USB 的数据线D-+（绿色线）
+３
+DM
+USB 的数据线D-（白色线）
+４
+VCC
+电源正极
+
+
+=== PDF PAGE 11 ===
+10
+*USB 接口可输出视频信号，用于屏幕显示
+(三)
+工作原理
+
+人脸锁算法模组包括了算法主板和双摄像机+灯板。双摄像机和灯板接入到算法模组，算法模组通过
+UART 与客户锁控板对接。
+
+锁控板通过UART 通讯与模组数据交互，同时给人脸锁算法模组供电，实现智能门锁增加人脸识别功
+能。
+
+人脸锁算法模组通过USB 输出彩色视频给猫眼主板实现可视功能。
+
+
+=== PDF PAGE 12 ===
+11
+五、结构说明
+(一)
+人脸算法主板外图
+(二)
+尺寸图
+长*宽*高（max）：40mm*40mm*7.5mm（max）
+(三)
+盖板的选择
+(1) 材质：玻璃或亚克力；
+(2) 透光率：≥90%（850nm 波段），建议喷涂增透膜提高透光率；
+(3) 厚度：0.55mm~1.5mm，建议1mm 最佳。
+
+
+=== PDF PAGE 13 ===
+12
+(四)
+盖板与摄像头模组
+1. 盖板与摄像头模组正贴安装
+如果盖板与摄像头模组间隙较大，则LED 灯光会通过盖板反射进入红外摄像头，会导致红外图像过
+曝从而导致人像无法正常识别。
+盖板与摄像头模组安装示意图
+在安装摄像头模组时，建议摄像头模组与盖板尽量贴合，间隙≤0.5mm；同时，摄像头模组与盖板的接触
+面采用遮光泡棉（建议厚度：1mm）进行遮光，遮光泡棉应紧贴盖板，但需在泡棉的压缩量范围以内。遮光泡
+棉的挖孔必须在摄像头模组的可视区域之外，避免导致可视区域的损失。盖板的丝印区也必须在摄像头模组的可
+视区域之外，避免导致摄像头可视区域的损失。
+2. 盖板与摄像头模组带倾角安装
+如果需要适配直板的锁体结构，由于摄像头模组本身需要在内部形成一个倾斜角度，所以摄像头模组与
+盖板之间会有一定的间隙。在这种情况下，需要做特殊的遮光处理。
+a）结构设计
+需要定做类似导筒状的结构（如下图）
+支架导筒正面示意图
+支架导筒背面示意图
+
+将LED 与
+Camera 的光路进行一定程度的隔离。导筒需要选用透光率低的材料（或者在表面涂深色漆）
+来隔绝红外光线在导筒内部透射而导致的光斑。
+
+
+=== PDF PAGE 14 ===
+13
+
+同时，导筒与盖板接触面建议采用遮光棉进行遮光。
+
+为减少光线反射对成像的干扰，需降低IR Camera 导筒表面的光线反射率（比如在其表面增加哑光
+黑涂层）。
+b）结构示意图
+遮光泡棉与盖板正面示意图
+支架与盖板侧面面示意图
+*注：基于光线投影，“正面示意图”中的出光孔形状应该为类似椭圆的形状。
+c）导筒开孔大小选择
+根据Camera 的可视区域，并考虑到开模的公差与安装公差，建议
+LED 的水平开孔角度≥90°；IR 
+Camera 的水平开孔角度≥60°；两者垂直的开孔角度≥78°（如下图）。
+摄像头支架水平开孔示意图
+
+
+=== PDF PAGE 15 ===
+14
+d)安装位置选择
+
+摄像头光心距离盖板的距离越短越好；
+
+摄像头模组镜面与盖板的距离，尽量控制在1mm 以内。
+3. 摄像头的安装高度和倾斜角度
+建议安装高度和镜头倾斜角度，人身高的覆盖范围如下表所示：
+4.
+模组和支架的装配
+
+摄像头置于客户的支架上时，应有定位，以免在打螺钉时发生窜动，致使摄像头中心偏离孔位，遮挡
+成像。
+
+摄像头模组两侧的通孔直径为3.2mm，优先选择M3 螺钉，若客户支架直径较小，可使用M2.5 螺
+钉。算法版固定孔的直径为3.5mm，应使用M3 螺钉。螺钉长度根据客户支架螺丝柱高度灵活选择。
+
+安装完毕后，摄像头中心应与客户支架通孔中心对正，保证摄像头成像不被遮挡。算法版不能被其他
+结构碰触、挤压，以免短路或者损坏。模组的排线弯曲变形应自然，不能左右扭曲弯折。排线和算法
+板的接口应对正，不能倾斜脱离。
+镜头离地高度
+镜头倾斜角度
+识别距离
+人身高覆盖范围
+120~130cm
+20°
+30~100cm
+135~215cm
+120~130cm
+23°
+30~100cm
+140~220cm
+
+
+=== PDF PAGE 16 ===
+15
+六、软件通信协议对接
+(一) 通信协议
+人脸识别模组处于从属地位，主控需要通过不同指令让模组完成各种功能。
+1.
+通信消息格式
+主控与FM22x 系列双目人脸识别模组通信的基本消息格式如下表所示，
+基本消息格式
+SyncWord
+MsgID
+Size
+Data
+ParityCheck
+2 bytes
+1 byte
+2 bytes
+N bytes
+1 byte
+下表是对各个字段的详细说明。
+基本消息格式字段详细说明
+字段
+长度
+说明
+SyncWord
+2bytes
+固定的消息开头同步字0xEF 0xAA
+MsgID
+1byte
+消息ID (例如RESET)
+Size
+2bytes
+Data size, 单位byte
+Data
+N bytes
+消息对应的data,command 消息对应的参数。
+65535>=N>=0，N=0 表示此消息无参数。
+Parity
+Check
+1 byte
+协议的奇偶校验码，计算方式为整条协议除去SyncWord 部分
+后，其余字节按位做XOR 运算。
+2.
+人脸锁算法模组消息接收(H>>M)
+模组接收到的完整协议格式如下表所示，主控应按照该格式向模组发送命令。
+
+
+=== PDF PAGE 17 ===
+16
+H>>M 协议格式说明
+command 和data 定义如下表所示。
+H>>M 协议格式数据详细说明
+名称
+SyncWor
+d
+MsgID
+Size
+Data
+ParityCheck
+字节数
+2 bytes
+1 byte
+2 bytes
+N bytes
+1 byte
+内容
+0xEFAA
+command
+高八位
+低八位
+data
+checksum
+command
+(*表示携带data)
+code
+data
+说明
+结构体
+内容
+RESET
+0x10
+无
+无
+GET STATUS
+0x11
+无
+无
+VERIFY*
+0x12
+s_msg_verify_
+data
+pd_rightaway
+(1byte)
+解锁成功后是否立刻断
+电(yes:1  no:0)
+Timeout
+(1byte)
+解锁超时时间
+（单位s）
+ENROLL
+0x13
+s_msg_enroll_
+data
+admin
+是否设置为管理员(yes:1
+no:0 )
+user_name
+(32bytes)
+录入用户姓名
+s_face_dir(1byte)
+用户需要录入的方向，
+具体参数下表“ 人脸方
+向定义”所示
+timeout
+(1 byte)
+录入超时时间
+（单位s）
+ENROLL_SINGLE
+0x1D
+s_msg_enroll_
+data
+admin
+是否设置为管理员(yes:1
+no:0 )
+user_name
+(32bytes)
+录入用户姓名
+s_face_dir
+(1byte)
+不使用
+
+
+=== PDF PAGE 18 ===
+17
+timeout
+(1 byte)
+录入超时时间
+（单位s）
+DELETE USER*
+0x20
+s_msg_delus
+er_data
+user_id_heb
+(1byte)
+user_id_leb
+(1byte)
+待删除用户的ID
+DELETE ALL
+0x21
+无
+删除所有用户
+GET USER INFO*
+0x22
+s_msg_getuser
+info_data
+user_id_heb
+(1byte)
+已注册用户的ID
+user_id_leb
+(1byte)
+FACE RESET
+0x23
+无
+清除录入状态
+MID_GET_ALL_U
+SERID
+0x24
+无
+获取所有已注册用户的
+数量和ID
+MID_ENROLL_ITG
+0x26
+s_msg_enroll_
+itg
+admin
+是否设置为管理员(yes:1
+no:0 )
+user_name
+(32bytes)
+录入用户姓名
+face_dir
+(1byte)
+不使用
+enroll_type
+(1 byte)
+注册类型：交互
+录入或单帧录入
+enable_duplicate
+(1 byte)
+0
+timeout
+(1 byte)
+录入超时时间
+（单位s）
+Reserved
+(3 byte)
+预留位
+
+
+=== PDF PAGE 19 ===
+18
+GET VERSION
+0x30
+无
+获取软件版本
+INIT
+ENCRYPTIO*
+0x50
+s_msg_init_encr
+yption_data
+seed[4](4 bytes)
+主控发送一个随机数
+mode
+MID_SET_REL
+EA
+SE_ENC_KEY
+0x52
+s_msg_enc_ke 
+y_number_dat
+a
+enc_key_number
+[16]
+加密序列
+MID_SET_DEB
+U
+G_ENC_KEY
+0x53
+s_msg_enc_ke
+y_number_dat
+a
+enc_key_num
+ber[16]
+加密序列
+MID_GET_SN
+0x93
+无
+设备唯一序列号
+READ_USB_UVC_P
+ARAMETERS
+0xB0
+无
+usb 传图参数设置
+SET_USB_UVC_PAR
+AMETERS
+0xB1
+s_msg_usb_
+uvc_data
+USB type
+(1byte)
+USB1.1 : 0x11
+USB2.0 : 0x20
+图像旋转180度
+和图像镜像
+(1byte)
+BIT0 : 0-不旋转，1-旋转
+180度
+BIT1 : 0-不镜像，1-镜
+像翻转
+JPEG图像
+质量百分比
+(1byte)
+10 ~ 99
+MID_UPGRADE_F
+W
+0xF6
+无
+USB固件升级
+MID_ENROLL_WIT
+H_PHOTO
+0xF7
+s_msg_enroll_
+photo
+Seq heb
+(1byte)
+照片注册
+Seq leb
+(1byte)
+Phpoto data[n]
+(n bytes)
+
+
+=== PDF PAGE 20 ===
+19
+人脸方向定义如下表所示。
+人脸方向定义说明
+st_face_dir(人脸方向定义)
+code
+说明
+FACE_DIRECTION_UP
+0x10
+录入朝上的人脸
+FACE_DIRECTION_DOWN
+0x08
+录入朝下的人脸
+FACE_DIRECTION_LEFT
+0x04
+录入朝左的人脸
+FACE_DIRECTION_RIGHT
+0x02
+录入朝右的人脸
+FACE_DIRECTION_MIDDLE
+0x01
+录入正向的人脸
+FACE_DIRECTION_UNDEFINE
+0x00
+未定义，默认为正向
+人脸录入命令类型定义如下表所示。
+人脸录入命令类型定义说明
+示例：0xEF 0xAA 0x10 0x00 0x00 0x10
+H>>M 协议示例
+这条消息是主控发送给模组的RESET 消息，数据为长度为0。
+3.
+人脸锁算法模组消息发送(M>>H)
+模组主要发送三种类型的消息，分别是REPLY，NOTE，IMAGE。
+DEMO MODE*
+0xFE
+s_msg_demo
+mode_data
+enable
+(1byte)
+enable:1
+disable: 0
+enroll_type(人脸录入命令类型)
+Code  
+说明
+FACE_ENROLL_TYPE_INTERA CTIVE
+0x0
+交互录入
+FACE_ENROLL_TYPE_SINGLE
+0x1
+单帧录入
+名称
+SyncWord
+MsgID
+Size
+Data
+ParityCheck
+内容
+0xEFAA
+0x10 (MID_RESET)
+0x00
+0x00
+无
+0x10
+
+
+=== PDF PAGE 21 ===
+1）REPLY 消息的发送
+模组向主控发送的REPLY 消息的完整协议如下表所示。
+M>>H REPLY 消息协议格式说明
+mid 表示模组当前正在处理的任务，例如当mid = MID_ENROLL(0x13) 时，表示该消息是模组处理
+完enroll 任务后回复的消息。mid 详细如下表所示。
+M>>H REPLY 消息中mid 定义说明
+mid
+(*表示携带
+data)
+code
+data[0]
+说明
+结构体
+内容
+MID_RESET
+0x10
+无
+无
+MID_GETSTATUS
+*
+0x11
+s_msg_repy_getst
+atus_data
+status
+(1byte)
+模组的状态包括：
+IDLE(0),BUSY(1),E
+RROR(2),INVA
+LID(3)
+MID_VERIFY*
+(只有当result结果
+为
+MR_SUCCESS
+时才有user_id)
+0x12
+s_msg_reply_verif
+y_data
+user_id_heb
+(1byte)
+已验证用户的ID
+user_id_leb
+(1byte)
+user_name
+(32 bytes)
+用户名字
+admin
+(1byte)
+是否为管理员
+unlockStatus
+(1 byte)
+无
+MID_ENROLL*
+0x13
+s_msg_reply_enrol
+user_id_heb
+已注册用户的ID
+名称
+SyncWord
+MsgID
+Size
+Data
+ParityCheck
+字节数
+2 bytes
+1 byte
+2 bytes
+N bytes
+1 byte
+内容
+0xEFAA
+MID_R
+EPLY 
+(0x00)
+高
+八
+位
+低
+八
+位
+s_msg_reply_data
+checksum
+mid
+(1byte
+result
+(1byte)
+data[0]
+(n-byte)
+20
+
+
+=== PDF PAGE 22 ===
+21
+(只有当result结果
+为
+MR_SUCCESS
+时才有user_id)
+l_data
+(1byte)
+user_id_leb
+(1byte)
+face_direction(1
+byte)
+各个方向人脸的录
+入状态
+MID_ENROLL_ 
+SINGLE *
+(只有当result结果
+为
+MR_SUCCESS
+时才有user_id)
+0x1D
+s_msg_reply_enrol
+l_single_data
+user_id_heb
+(1byte)
+已注册用户的ID
+user_id_leb
+(1byte)
+face_direction(1
+byte)
+01（表示正脸录
+入）
+MID_DELUSER
+0x20
+无
+无
+MID_DELALL
+0x21
+无
+无
+MID_GETUSE
+RINFO*
+0x22
+s_msg_reply_g
+etuserinfo_data
+user_id_heb
+(1byte)
+已注册用户的ID
+user_id_leb
+(1byte)
+user_name
+(32bytes)
+已注册用户的姓名
+admin(1byte)
+是否为管理员
+MID_FACERESET
+0x23
+无
+无
+MID_GET_ALL_US
+ERID*
+0x24
+s_msg_reply_all_u
+serid_data
+user_counts
+(1 byte)
+已注册用户数量
+users_id[MAX_U
+SER_COUNTS*2]
+(50*2 bytes)
+所有已注册用户
+ID，使用连续两个
+字节存储一个ID，
+先存高八位
+MID_ENROLL_ITG
+*(只有当result结果
+为
+MR_SUCCESS
+时才有user_id)
+0x26
+s_msg_reply_enrol
+l_data
+user_id_heb
+(1byte)
+user_id_leb
+(1byte)
+已注册用户的ID
+MID_GET_VERSIO
+N*
+0x30
+s_msg_reply_versi
+on_data
+版本信息
+MID_INIT_EN
+CRYPTION
+0x50
+s_msg_reply_i
+nit_encryption
+_data
+device_id[20](20 
+bytes)
+设备id
+信息
+MID_SET_RELEAS
+E_ENC_KEY
+0x52
+无
+无
+
+
+=== PDF PAGE 23 ===
+22
+MID_SET_DE
+BUG_ENC_K EY
+0x53
+无
+无
+MID_GET_SN
+0x93
+Device_SN[32]
+（32bytes）
+设备唯一序列号信
+息，前8字节有效
+READ_USB_UVC_
+PARAMETERS
+0xB0
+s_msg_usb_uvc_d
+ata
+USB type
+(1byte)
+USB1.1 : 0x11
+USB2.0 : 0x20
+图像旋转180度
+和图像镜像
+(1byte)
+BIT0 : 0-不旋转，1-
+旋转180度
+BIT1 : 0-不镜像，
+1-镜像翻转
+JPEG图像质量百分
+比(1byte)
+10 ~ 99
+SET_USB_UVC_PA
+RAMETERS 
+0xB1
+无
+Usb 传图参数设置
+结果
+MID_UPGRADE_F
+W
+0xF6
+s_msg_reply_
+upgradefw
+Progress
+(1byte)
+升级进度百分比
+MID_ENROLL_WI
+TH_PHOTO
+0xF7
+s_msg_reply_enr
+oll_photo
+Seq heb(1bit)
+包序号
+Seq leb(1bit)
+MID_DEMOM 
+ODE
+0xFE
+无
+无
+result 表示该命令的执行结果，详细如下表所示。
+M>>H REPLY 消息中result 定义说明
+result
+code
+说明
+MR_SUCCESS
+0
+成功
+MR_REJECTED
+1
+模组拒绝该命令
+MR_ABORTED
+2
+录入/验证算法已终止
+MR_FAILED4_CAMERA
+4
+相机打开失败
+MR_FAILED4_UNKNOWNREASON
+5
+未知错误
+MR_FAILED4_INVALIDPARAM
+6
+无效的参数
+MR_FAILED4_NOMEMORY
+7
+内存不足
+MR_FAILED4_UNKNOWNUSER
+8
+没有已录入的用户
+
+
+=== PDF PAGE 24 ===
+23
+MR_FAILED4_MAXUSER
+9
+录入超过最大用户数量
+MR_FAILED4_FACEENROLLED
+10
+人脸已录入
+MR_FAILED4_LIVENESSCHECK
+12
+活体检测失败
+MR_FAILED4_TIMEOUT
+13
+录入或解锁超时
+MR_FAILED4_AUTHORIZATION
+14
+加密芯片授权失败
+MR_FAILED4_READ_FILE
+19
+读文件失败
+MR_FAILED4_WRITE_FILE
+20
+写文件失败
+MR_FAILED4_NO_ENCRYPT
+21
+通信协议未加密
+MR_FAILED4_NO_RGBIMAGE
+23
+RGB 图像没有ready
+MR_FAILED4_JPGPHOTO_LARGE
+24
+JPG照片过大（照片注册）
+MR_FAILED4_JPGPHOTO_SMALL
+25
+JPG照片过小（照片注册）
+示例：0xEF 0xAA 0x00 0x00 0x05 0x13 0x00 0x00 0x03 0x1F 0x0A
+M>>H REPLY 消息协议示例
+名
+称
+Sync
+Word
+MsgI
+D
+Size
+Data
+Parity
+Check
+内
+容
+0xEFA
+A
+0x00
+(MID_ 
+REPLY
+)
+0x
+00
+0x
+05
+s_msg_reply_data
+0x0A
+0x13
+(MID_
+ENROL
+L)
+0x00
+(MR_
+SUCC
+ESS)
+0x00
+(user_
+id_
+heb)
+0x03
+(user_
+id_leb
+)
+0x1F
+(face_di
+rection)
+这条消息表示这是模组回复给主控的REPLY 消息，数据部分占5 字节，录入成功且录入的用户ID 是
+3。
+2）NOTE 消息的发送
+NOTE 消息主要作用是主动向主控返回一些信息，目前NOTE 消息主要在三种情况下发送：
+a)开机时模组向主控发送NID_READY；
+b)录入过程中模组向主控发送人脸信息；
+c)解锁过程中模组向主控发送人脸信息。
+
+
+=== PDF PAGE 25 ===
+24
+模组向主控发送的NOTE 消息的完整协议如下表所示。
+M>>H NOTE 消息协议格式说明
+名称
+SyncWord
+MsgID
+Size
+Data
+ParityCheck
+字节数
+2 bytes
+1 byte
+2
+bytes
+N bytes
+1 byte
+内容
+0xEFAA
+MID_N
+OTE
+(0x01)
+高
+八
+位
+低
+八
+位
+s_msg_note_data
+checksum
+nid
+(1byte)
+data[0]
+(n-bytes)
+nid 表示enroll 过程中算法的执行结果，详细如下：
+M>>H NOTE 消息中nid 定义说明
+nid (*表示携带data)
+code
+说明
+NID_READY
+0
+模组已准备好
+NID_FACE_STATE*
+1
+算法执行成功，并且返回人脸信息_note_data_face
+NID_UNKNOWNERROR
+2
+未知错误
+NID_OTA_DONE*
+3
+无
+NID_EYE_STATE
+4
+无
+NID_FACE_STATE 所携带的数据data 主要存储了人脸信息，详细如下：
+M>>H NOTE 消息中NID_FACE_STATE 对应的Data 说明
+结构
+s_note_data_face
+内容
+state
+left
+top
+Right
+bottom
+yaw
+pitch
+roll
+类型
+int16_t
+int16_t
+int16_t
+int16_t
+int16_t
+int16_t
+int16_t
+int16_t
+字节
+2bytes
+2bytes
+2bytes
+2bytes
+2bytes
+2bytes
+2bytes
+2bytes
+
+
+=== PDF PAGE 26 ===
+25
+state:表示人脸当前的状态，主要包括以下几种情况：
+M>>H NOTE 消息中NID_FACE_STATE 对应的Data 的state 说明
+人脸状态(state)
+cod
+说明
+FACE_STATE_NORMAL
+0
+人脸正常
+FACE_STATE_NOFACE
+1
+未检测到人脸
+FACE_STATE_TOOUP
+2
+人脸太靠近图片上边沿，未能录入
+FACE_STATE_TOODOWN
+3
+人脸太靠近图片下边沿，未能录入
+FACE_STATE_TOOLEFT
+4
+人脸太靠近图片左边沿，未能录入
+FACE_STATE_TOORIGHT
+5
+人脸太靠近图片右边沿，未能录入
+FACE_STATE_FAR
+6
+人脸距离太远，未能录入
+FACE_STATE_CLOSE
+7
+人脸距离太近，未能录入
+FACE_STATE_EYEBROW_OCCLUSION
+8
+眉毛遮挡
+FACE_STATE_EYE_OCCLUSION
+9
+眼睛遮挡
+FACE_STATE_FACE_OCCLUSION
+10
+脸部遮挡
+FACE_STATE_DIRECTION_ERROR
+11
+录入人脸方向错误
+FACE_STATE_EYE_CLOSE_STATUS_OPEN_EYE
+12
+在闭眼模式检测到睁眼状态
+FACE_STATE_EYE_CLOSE_STATUS
+13
+闭眼状态
+FACE_STATE_EYE_CLOSE_ UNKNOW_STATUS
+14
+在闭眼模式检测中无法判定睁闭眼状
+s_note_data_face 中其它成员的具体含义如下所示：
+left:人脸框距离图片最左侧的距离（负数表示人脸框已超出图片最左侧）
+top:人脸框距离图片最上方的距离（负数表示人脸框已超出图片上方）
+right:人脸框距离图片最右侧的距离（负数表示人脸框已超图片最右侧）
+bottom:人脸框距离图片最下方的距离（负数表示人脸框已超出图片最下方）
+yaw,pitch,roll 表示的旋转方向。其中yaw 为负表示左转头，yaw 为正表示右转头；pitch 为负表示
+向上抬头，pitch 为正表示向下低头；roll 为负表示向右歪头，roll 为正表示向左歪头。
+示例：0xEF 0xAA 0x01 0x00 0x01 0x00 0x00
+
+
+=== PDF PAGE 27 ===
+26
+M>>H NOTE 消息协议示例
+名
+称
+SyncWor
+d
+MsgID
+Size
+Data
+ParityCheck
+内
+容
+0xEFAA
+0x01(MI
+D_NOTE)
+0x00
+0x01
+s_msg_note_data
+0x00
+0x00(NID_REA
+DY)
+无
+这条消息表示这是模组向主控发送的NOTE 消息，数据长度为1 字节，模组已经准备好接收其他命令。
+3）IMAGE 消息发送
+模组向主控发送的IMAGE 消息的完整协议如下表所示。
+M>>H IMAGE 消息协议格式说明
+名称
+SyncWord
+MsgID
+Size
+Data
+ParityCheck
+字节数
+2 bytes
+1 byte
+2 bytes
+N bytes
+1 byte
+内容
+0xEFAA
+MID_IMA
+GE(0x02)
+高
+八
+低
+八
+image data
+checksum
+(二) 功能实现示例
+1.
+主控接收消息流程
+主控接收模组发送的消息可以遵循下图所示流程。
+
+
+=== PDF PAGE 28 ===
+27
+主控接收模组消息流程图
+2.
+一般消息处理流程
+一般消息处理流程图
+3.
+上下电流程
+主控主动控制模组的上电和下电，如下图所示。模组上电即进入启动流程，启动进入standby 状态会通
+知主控MSG:NOTE:READY，主控开始发送命令消息，模组处理并返回结果。模组无消息发送或超时，主
+控可断电。
+
+
+=== PDF PAGE 29 ===
+28
+上下电处理流程图
+4.
+录入人脸流程
+录入人脸流程图
+在录入过程中，人脸锁算法模组不限制录入方向的顺序，用户可以任意组合录入方向的顺序，上图是以
+其中一种顺序为例进行说明。
+当主控下达录入某个方向的人脸的指令后，模组开始工作，并实时地返回人脸的状态、位置、姿态等
+信息（以NOTE 消息的形式返回），用户可根据该信息提醒录入人进行姿态位置的调整，当录入成功后，模
+组将以REPLY 消息的形式返回录入结果，如果录入不成功，模组也会相应地返回失败的原因。
+值得注意的是，当模组采集到的第一帧图像就录入成功时，将直接以REPLY 消息的形式返回结果。
+
+
+=== PDF PAGE 30 ===
+29
+录入过程中可通过FACE
+RESET 指令终止录入,先前的录入状态也会清零。
+如果在录入过程中突然断电，之前录入的人脸也不会保存。
+5.
+录入说明
+人脸录入各个方向的角度说明如下：
+人脸录入角度说明
+录入方向
+偏转角度
+正脸
+正对摄像头，无偏转角度
+向上
+正脸向上偏转5~55 度
+向下
+正脸向下偏转5~55 度
+向右
+正脸向右偏转8~60 度
+向左
+正脸向左偏转8~60 度
+其中，向上和向下偏转如下图所示。
+人脸录入上下示意图
+向左和向右偏转如下图所示。
+人脸录入左右示意图
+
+
+=== PDF PAGE 31 ===
+30
+请不要采用如下图所示的转头方式。
+人脸录入错误示意图
+我们建议用户在实际录入的过程中，缓缓向某个方向转头，并且保持偏转，请不要过快的转头或者立
+刻回归正脸状态。
+6.
+单帧录入
+单帧录入相比录入流程的区别，主要在于单帧录入只需要一张正脸即可录入成功。而不需要交互五次
+完成注册。
+7.
+验证人脸流程
+
+
+=== PDF PAGE 32 ===
+31
+验证人脸流程
+8.
+加密通信流程
+加密通信流程如下图所示。
+①主控给FM2xx 系列人脸识别模组上电
+②FM2xx 系列人脸识别模组发送READY（明文）给主控
+③模组第一次开机需要调用MID_SET_RELEASE_ENC_KEY 指令设置私有协议需要的16bytes 序列。
+④主控采用随机数生成随机序列并发送给FM2xx 系列人脸识别模组（4bytes）
+⑤FM2xx 系列人脸识别模组和主控双方根据这随机序列，采用自定义的私有协议（生成16bytes 
+密码。双方采用相同算法生成相同的密码。之后双方本次会话都采用此密码加解密。
+⑥FM21x 系列人脸识别模组返回状态并采用随机密码AES/SMPL 加密发送产品序列号给主控
+⑦主控解密，鉴别设备ID 确认身份后开始处理需求指令，录入或验证等。
+⑧主控采用随机生成的密码，AES/SMPL 加密的方式对指令和数据加密并发送给FM2xx 系列人脸识
+别模组。
+⑨FM2xx 系列人脸识别模组用第4 步解密出来的密码解密，判断指令合法性并处理该指令。
+⑩FM2xx系列人脸识别模组用第4 步解密出来的密码对指令处理结果和数据加密，并发送给主控。
+
+
+=== PDF PAGE 33 ===
+                                                                                        
+32 
+ 
+加密通讯流程 
+(三) 补充说明 
+1. 
+MID_REPLY 
+主控发送给模组的每条命令，最终都会收到模组的 MID_REPLY 回复，该消息包含主控发送的命令 mid，
+命令的执行结果 result，以及可能返回的数据data。 
+typedef struct { 
+uint8_t mid; // the command(message) id to reply (the request message ID) 
+uint8_t result; // command handling result: success or failed -> s_msg_result 
+uint8_t data[0]; 
+} s_msg_reply_data; 
+命令的执行结果 result 可能是以下几种情况： 
+/* message result code */ 
+typedef uint8_t s_msg_result; 
+const uint8_t MR_SUCCESS = 0; // success 
+const uint8_t MR_REJECTED = 1; // module rejected this command 
+const uint8_t MR_ABORTED = 2; // algo aborted 
+const uint8_t MR_FAILED4_CAMERA =4; // camera open failed 
+const uint8_t MR_FAILED4_UNKNOWNREASON = 5; // UNKNOWN_ERROR 
+const uint8_t MR_FAILED4_INVALIDPARAM = 6; // invalid param 
+const uint8_t MR_FAILED4_NOMEMORY = 7; // no enough memory 
+const uint8_t MR_FAILED4_UNKNOWNUSER = 8; // exceed limitation 
+const uint8_t MR_FAILED4_MAXUSER = 9; // exceed maximum user number 
+const uint8_t MR_FAILED4_FACEENROLLED = 10; // this face has been enrolled 
+const uint8_t MR_FAILED4_LIVENESSCHECK = 12;// liveness check failed 
+const uint8_t MR_FAILED4_TIMEOUT = 13; // exceed the time limit 
+
+
+=== PDF PAGE 34 ===
+33
+const uint8_t MR_FAILED4_AUTHORIZATION = 14;// authorization failed
+const uint8_t MR_FAILED4_READ_FILE = 19; // read file failed
+const uint8_t MR_FAILED4_WRITE_FILE = 20; // write file failed
+const uint8_t MR_FAILED4_NO_ENCRYPT = 21; // encrypt must be set
+const uint8_t MR_FAILED4_NO_RGBIMAGE= 23; // rgb image is not ready
+/* message result code end */
+返回的data 根据mid 而有所不同，在头文件message.h 中，以“s_msg_reply_”开头的结
+构体都是各个指令发送reply 消息时所携带的data，以verify 为例如下：
+/* message reply data definitions */
+typedef struct {
+uint8_t user_id_heb;
+uint8_t user_id_leb;
+uint8_t user_name[USER_NAME_SIZE];
+uint8_t admin;
+uint8_t unlockStatus;
+} s_msg_reply_verify_data;
+2.
+MID_NOTE
+MSG::NOTE 为模组向主控主动上报的信息，例如当模组上电后会主动向主控发送一条NOTE，表明自
+己已经READY，可以接收主控的命令，主控收到该NOTE 消息后即可开始发送录入或者验证命令。
+NOTE 消息中所包含的数据为:
+typedef struct {
+uint8_t nid; // note id
+uint8_t data[0];
+} s_msg_note_data;
+/* module -> host note end */
+
+
+=== PDF PAGE 35 ===
+34
+3.
+MID_RESET
+主控发送这条命令后，模组将取消之前正在执行的命令（例如录入、解锁等），返回STANDBY 状态。
+4.
+MID_GETSTATUS
+主控发送该命令后，模组返回自身当前的状态，主要包括：MS_STANDBY(0):模组处于空闲状态，等
+待主控命令MS_BUSY(1):模组处于工作状态MS_ERROR(2):模组出错，不能正常工作MS_INVALID(3):模
+组未进行初始化
+5.
+MID_VERIFY
+MSG::VERIFY
+为最常用功能，其携带的data
+如下：
+// verify
+typedef struct {
+uint8_t pd_rightaway; // power down right away after verifying
+uint8_t timeout; // timeout, unit second, default 10s
+} s_msg_verify_data;
+[pd_rightaway]表示是否在解锁后立刻关机；[timeout]为解锁超时时间（单位
+s），默认为
+10s，
+可以在发送解锁命令时设置，超时时间用户可以任意设定，最大不超过255s。
+解锁过程中，模组返回NOTE 和REPLY 两种消息。
+NOTE 主要返回的是当前帧图片中人脸的状态，以及人脸位置和姿态。
+REPLY 主要返回的是解锁过程执行完毕后的最终结果，可能返回的消息包括：MR_SUCCESS，
+MR_FAILED4_NOSUCHFACE，MR_ABORTED 等，当返回结果是MR_SUCCESS 时，表示解锁成功。
+REPALY 会携带是什么样的方式解锁。数据结构如下：
+typedef struct {
+uint8_t user_id_heb;
+uint8_t user_id_leb;
+uint8_t user_name[USER_NAME_SIZE];
+uint8_t admin;
+uint8_t unlockStatus;
+} s_msg_reply_verify_data;
+
+
+=== PDF PAGE 36 ===
+35
+6.
+MID_ENROLL/MID_ENROLL_SINGLE
+MSG::ENROLL
+也是比较常用的功能，其附带的data
+如下:
+// enroll user
+typedef struct {
+uint8_t admin; // the user will be set to admin
+uint8_t user_name[32];
+s_face_dir face_direction;
+uint8_t timeout;
+} s_msg_enroll_data;
+[admin]指明该录入的人为管理员；[timeout]为录入过程中的超时时间（单位s），默认为10s，可以
+在发送录入命令时设置，超时时间用户可以随意设置，最大不超过255s；[face_direction]仅在MID_ENROLL
+中有效, 表示用户要录入的人脸方向，有效的人脸方向有5 种，定义如下：
+/* msg face direction */
+typedef uint8_t s_face_dir;
+const uint8_t FACE_DIRECTION_UP = 0x10; // face up
+const uint8_t FACE_DIRECTION_DOWN = 0x08; // face down
+const uint8_t FACE_DIRECTION_LEFT = 0x04; // face left
+const uint8_t FACE_DIRECTION_RIGHT = 0x02; // face right
+const uint8_t FACE_DIRECTION_MIDDLE = 0x01; // face middle
+const uint8_t FACE_DIRECTION_UNDEFINE = 0x00; // face undefine
+录入过程中同样也会返回NOTE 和REPLY 两种消息。
+NOTE 主要返回的是当前帧图片中人脸的状态，以及人脸位置和姿态。
+REPLY 主要返回录入过程执行完毕后的最终结果，当返回MR_SUCCESSS 时，表示录入成功。REPLY 
+同时也会携带一些信息返回，如下所示：
+typedef struct {
+uint8_t user_id_heb;
+uint8_t user_id_leb;
+uint8_t face_direction;
+
+
+=== PDF PAGE 37 ===
+36
+} s_msg_reply_enroll_data;
+其中[face_direction]，数据的低5 位从高到低分别表示人脸方向的朝上、朝下、朝左、朝右和正向，
+如下图所示，1 表示该朝向已录入，0 表示该朝向未录入。
+人脸已录入状态字解析
+7.
+MID_ENROLL_ITG
+MSG::ENROLL_IT 是对1.15.6 ENROLL 命令的补充和扩展，录入类型可以在参数结构中指定
+，并可以让用户选择是否重复录入；
+其附带的data 如下:
+// enroll user intergrated
+typedef struct {
+uint8_t admin; // the user will be set to admin, 1:admin user, 0:normal user
+uint8_t user_name[USER_NAME_SIZE];
+uint8_t face_direction; // reference FACE_DIRECTION_*
+uint8_t enroll_type; // reference FACE_ENROLL_TYPE_*
+uint8_t enable_duplicate; // enable user enroll duplicatly, 1:enable, 0:disable
+// when enroll_type is equal to FACE_ENROLL_TYPE_RGB，the enable_duplicate can be set 
+to 2, it means that cant duplicate enroll with username
+uint8_t timeout; // timeout unit second default 10s
+uint8_t reserved[3]; // reserved feild
+} s_msg_enroll_itg;
+
+
+=== PDF PAGE 38 ===
+37
+[enroll_type] FACE_ENROLL_TYPE_INTERACTIVE 时，为交互录入；FACE_ENROLL_TYPE_SINGLE
+为单帧录入
+[enable_duplicate]功能如下：
+0：不可以同一个人录入，但是user name 可以重复。
+1：可以同一个人重复录入，user name 也可以重复。
+2：可以同一个人录入，但是user name 不可以重复(仅在RGB 注册时有效)。
+8.
+MID_DELUSER
+MSG:DELUSER 为删除一个已注册的用户，通过user_id 指定。
+9.
+MID_DELALL
+MSG::DELALL 为删除所有注册的用户信息。
+10. MID_GETUSERINFO
+主控通过user id 指定要返回的注册用户，模组接收到该命令后会返回指定用户的信息，主要包括以下
+信息：
+typedef struct {
+uint8_t user_id_heb;
+uint8_t user_id_leb;
+uint8_t user_name[32];
+uint8_t admin;
+} s_msg_reply_getuserinfo_data;
+11. MID_ ENROLL_WITH_PHOTO
+主控发起照片注册，Seq 设置为0，Photo data 为4byte（大端模式）照片大小；
+模组返回Result 和Seq，
+当Result 为MR_SUCCESS, 主控将Seq 累加1（Seq 从1 开始发送照片数据），Photo data 为照
+片数据，照片数据分包大小为246byte，当最后一包不足时，为其实际字节数发送。
+
+
+=== PDF PAGE 39 ===
+38
+12. MID_DEMOMODE
+控发送该命令后，模组进入演示模式，这种模式下模组鉴权的流程中将不做特征比对，即所有人都可
+以解锁，但是仍然会进行活体检测。
+13. MID_GET_ALL_USERID
+获取所有已注册用户的数量和所有已注册用户的ID。

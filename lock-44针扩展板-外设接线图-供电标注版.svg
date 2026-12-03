@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2820" viewBox="0 0 2400 2820">
+<rect width="100%" height="100%" fill="#f1f6f9"/>
+<text x="70" y="40" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="56" font-weight="700" fill="#173044">心雨智能门锁 · 全外设接线与供电图</text>
+<text x="70" y="120" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="400" fill="#526579">ESP32-S3 N16R8 / 44 针 · 各模块分别标注 VCC、GND · GPIO 信号使用 3.3V 逻辑</text>
+<rect x="70" y="195" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="92" y="215" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">01  ST7789 屏幕</text>
+<text x="93" y="268" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO12 → SCL / SCK</text>
+<text x="93" y="307" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO11 → SDA / MOSI</text>
+<text x="93" y="346" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO13 → CS</text>
+<text x="93" y="385" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO9 → DC</text>
+<text x="93" y="424" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO10 → RES / RST</text>
+<text x="93" y="463" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO14 → BLK 控制</text>
+<rect x="86" y="522" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="98" y="533" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="98" y="571" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 3V3（须确认屏幕板支持 3.3V）</text>
+<text x="98" y="604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND</text>
+<text x="98" y="637" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">5V：仅在屏幕小板明确支持时使用</text>
+<text x="92" y="701" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">240×240；背光按小板规格接，GPIO14 为控制脚</text>
+<rect x="830" y="195" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="852" y="215" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">02  RC522 刷卡模块</text>
+<text x="853" y="268" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO12 → SCK</text>
+<text x="853" y="307" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO11 → MOSI</text>
+<text x="853" y="346" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO18 ← MISO</text>
+<text x="853" y="385" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO21 → SDA / SS / CS</text>
+<text x="853" y="424" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO17 → RST</text>
+<text x="853" y="463" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">IRQ 不接</text>
+<rect x="846" y="522" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="858" y="533" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="858" y="571" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">3.3V / VCC → 扩展板 3V3</text>
+<text x="858" y="604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND</text>
+<text x="858" y="637" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">5V：不接到常见 RC522 小板的 3.3V 脚</text>
+<text x="852" y="701" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">这里的 SDA 为 SPI 片选；按常见 3.3V 小板接</text>
+<rect x="1590" y="195" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="1612" y="215" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">03  PCF8574 + 4×4 键盘</text>
+<text x="1613" y="268" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO8 — SDA</text>
+<text x="1613" y="307" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO41 → SCL</text>
+<text x="1613" y="346" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">键盘 R1/R2/R3/R4</text>
+<text x="1613" y="385" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">    → P5 / P6 / P7 / P0</text>
+<text x="1613" y="424" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">键盘 C1/C2/C3/C4</text>
+<text x="1613" y="463" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">    → P1 / P2 / P3 / P4</text>
+<rect x="1606" y="522" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="1618" y="533" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="1618" y="571" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 3V3（按 3.3V 兼容小板方案）</text>
+<text x="1618" y="604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND；上拉接 3V3</text>
+<text x="1618" y="637" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">5V 供电方案须另核对 I²C 电平转换</text>
+<text x="1612" y="701" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">I²C 100kHz；先核对小板现有上拉和工作电压</text>
+<rect x="70" y="785" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="92" y="805" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">04  FPM383C 指纹（待确认型号）</text>
+<text x="93" y="858" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO15 → 模块 RX</text>
+<text x="93" y="897" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO16 ← 模块 TX</text>
+<text x="93" y="936" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">UART1 / 57600 / 8N1</text>
+<text x="93" y="975" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO5 触摸脚：当前不使用</text>
+<text x="93" y="1014" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">录入 / 匹配 / 删除：已有代码</text>
+<text x="93" y="1053" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">端子按标签接，不按线色猜</text>
+<rect x="86" y="1112" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="98" y="1123" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="98" y="1161" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 待确认；先不要猜接 3V3 或 5V</text>
+<text x="98" y="1194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND</text>
+<text x="98" y="1227" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">查具体型号规格后确定电压和供电针</text>
+<text x="92" y="1291" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">通信手册未列各变体供电；实物尚未确认</text>
+<rect x="830" y="785" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="852" y="805" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">05  FM225 人脸（待确认型号）</text>
+<text x="853" y="858" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO2 → 模块 RX</text>
+<text x="853" y="897" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO1 ← 模块 TX</text>
+<text x="853" y="936" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">UART0 / 115200 / 8N1</text>
+<text x="853" y="975" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">录入 / 匹配 / 删除：已有代码</text>
+<text x="853" y="1014" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">只适用于匹配协议的串口算法模组</text>
+<text x="853" y="1053" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">不适用于 OV2640 等裸摄像头</text>
+<rect x="846" y="1112" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="858" y="1123" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="858" y="1161" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">若适用随附 FM22x 手册：VCC → 5.5–9V</text>
+<text x="858" y="1194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">独立电源 ≥1A；电源负极与 GND 共地</text>
+<text x="858" y="1227" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">该手册方案：不使用 3V3 或普通 5V</text>
+<text x="852" y="1291" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">必须先核实型号；UART 信号为 3.3V</text>
+<rect x="1590" y="785" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="1612" y="805" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">06  SYN6288 语音模块</text>
+<text x="1613" y="858" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO6 → 模块 RXD</text>
+<text x="1613" y="897" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO42 ← 模块 TXD</text>
+<text x="1613" y="936" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">UART2 / 9600 / 8N1</text>
+<text x="1613" y="975" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">扬声器 → 模块音频输出端</text>
+<text x="1613" y="1014" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO 不直接接扬声器</text>
+<text x="1613" y="1053" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">喇叭阻抗和功率按模块规格</text>
+<rect x="1606" y="1112" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="1618" y="1123" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="1618" y="1161" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 3V3 / 5V 待核对小板规格</text>
+<text x="1618" y="1194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">确认支持 5V：VCC → 5V；支持 3.3V 则接 3V3</text>
+<text x="1618" y="1227" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND；UART 须兼容 3.3V</text>
+<text x="1612" y="1291" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">仅有芯片名称不足以确认语音小板的供电</text>
+<rect x="70" y="1375" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="92" y="1395" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">07  SG90 舵机 / 锁执行机构</text>
+<text x="93" y="1448" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO7 → 信号 S / PWM</text>
+<text x="93" y="1487" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">对应此前照片中的 SG90 舵机</text>
+<text x="93" y="1526" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">启动：0°；开锁：90°</text>
+<text x="93" y="1565" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">约 3 秒后回到 0°</text>
+<text x="93" y="1604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">实体锁舌需要核对机械行程</text>
+<text x="93" y="1643" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">更换舵机须重新核对额定电压</text>
+<rect x="86" y="1702" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="98" y="1713" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="98" y="1751" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">SG90 V+ → 独立稳压 5V 电源正极</text>
+<text x="98" y="1784" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">舵机 GND → 电源负极 → ESP32 GND</text>
+<text x="98" y="1817" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">3V3：不接舵机正极；GPIO7 仅作信号</text>
+<text x="92" y="1881" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">按启动/堵转电流选电源；扩展板供电能力待核</text>
+<rect x="830" y="1375" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="852" y="1395" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">08  蜂鸣器模块</text>
+<text x="853" y="1448" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO40 → 驱动 IN / 信号 S</text>
+<text x="853" y="1487" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">代码输出 PWM 提示音</text>
+<text x="853" y="1526" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">功率负载使用驱动级</text>
+<text x="853" y="1565" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">裸蜂鸣器不能照三针模块方式接</text>
+<text x="853" y="1604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">有源/无源及有效极性需核对</text>
+<text x="853" y="1643" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">模块 IN 须兼容 3.3V 信号</text>
+<rect x="846" y="1702" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="858" y="1713" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="858" y="1751" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 3V3 / 5V 待确认额定电压</text>
+<text x="858" y="1784" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">标 5V 的模块接 5V；标 3.3V 的接 3V3</text>
+<text x="858" y="1817" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND</text>
+<text x="852" y="1881" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">供电电压按实际蜂鸣器驱动板标签确定</text>
+<rect x="1590" y="1375" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="1612" y="1395" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">09  震动传感器模块</text>
+<text x="1613" y="1448" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO39 ← 数字输出 DO</text>
+<text x="1613" y="1487" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">AO 不接此数字输入</text>
+<text x="1613" y="1526" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">震动默认低电平有效</text>
+<text x="1613" y="1565" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">轻中重告警需现场校准</text>
+<text x="1613" y="1604" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">先核对具体传感器型号</text>
+<text x="1613" y="1643" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">DO 不能向 ESP32 输出 5V 高电平</text>
+<rect x="1606" y="1702" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="1618" y="1713" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="1618" y="1751" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">VCC → 3V3（仅限支持 3.3V 的模块）</text>
+<text x="1618" y="1784" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 扩展板 GND</text>
+<text x="1618" y="1817" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">仅支持 5V 时：5V 供电 + DO 电平转换</text>
+<text x="1612" y="1881" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">模块支持 3.3V 时，优先采用 3V3 方案</text>
+<rect x="70" y="1965" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="92" y="1985" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">10  门磁干接点</text>
+<text x="93" y="2038" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO4 ← 门磁开关一端</text>
+<text x="93" y="2077" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">另一端 → 扩展板 GND</text>
+<text x="93" y="2116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">接点闭合读低电平 = 门关</text>
+<text x="93" y="2155" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">默认配置关闭：须启用并重编译</text>
+<text x="93" y="2194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">适用于无源干接点开关</text>
+<text x="93" y="2233" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">带电门磁输出须另核对接口</text>
+<rect x="86" y="2292" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="98" y="2303" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="98" y="2341" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">无源干接点：不接 VCC</text>
+<text x="98" y="2374" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">3V3 / 5V：均无需连接</text>
+<text x="98" y="2407" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">只接 GPIO4 与 GND；内部启用上拉</text>
+<text x="92" y="2471" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">不能将带电输出直接当作干接点接入</text>
+<rect x="830" y="1965" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="852" y="1985" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">11  ESP32-S3 核心板 / USB</text>
+<text x="853" y="2038" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">USB 接电脑可烧录和查看日志</text>
+<text x="853" y="2077" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO19 / GPIO20 留给原生 USB</text>
+<text x="853" y="2116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">GPIO35 / 36 / 37 留给板内存储</text>
+<text x="853" y="2155" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">不要把 USB 数据脚接给其他外设</text>
+<text x="853" y="2194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">插入扩展板前核对方向与针序</text>
+<text x="853" y="2233" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">Wi-Fi 启动时也要检查供电稳定</text>
+<rect x="846" y="2292" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="858" y="2303" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="858" y="2341" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">核心板供电：通过 USB 输入 5V</text>
+<text x="858" y="2374" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">板载稳压转换为芯片需要的 3.3V</text>
+<text x="858" y="2407" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">GND → 模块公共地；5V 不接 3V3 脚</text>
+<text x="852" y="2471" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">选一种确认可用的供电路径，勿盲目并联电源</text>
+<rect x="1590" y="1965" width="720" height="558" rx="16" fill="white" stroke="#d6e2ea" stroke-width="2"/>
+<text x="1612" y="1985" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#087e83">12  扩展板电源排针</text>
+<text x="1613" y="2038" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">S / IO：GPIO 信号脚，逻辑 3.3V</text>
+<text x="1613" y="2077" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">V：电源脚，按具体丝印确认</text>
+<text x="1613" y="2116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">G / GND：公共地</text>
+<text x="1613" y="2155" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">红色排针不代表整板都为 5V</text>
+<text x="1613" y="2194" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">DC 插座按实物范围与极性供电</text>
+<text x="1613" y="2233" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">不能用 GPIO 给舵机/喇叭供电</text>
+<rect x="1606" y="2292" width="688" height="153" rx="10" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="1618" y="2303" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#ae560b">电源 / GND</text>
+<text x="1618" y="2341" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">3V3 排针 → 已确认支持 3.3V 的模块</text>
+<text x="1618" y="2374" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">5V 排针 → 已确认支持 5V 且电流允许的模块</text>
+<text x="1618" y="2407" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#173044">所有独立电源负极 → 公共 GND</text>
+<text x="1612" y="2471" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#526579">有 5V 排针不代表可承担全部外设启动电流</text>
+<rect x="70" y="2580" width="2240" height="185" rx="16" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="95" y="2598" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#173044">各方框黄色区域列出供电接法；“待确认”表示缺少实物规格，暂不能指定 3V3 或 5V。</text>
+<text x="95" y="2637" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#173044">屏幕和 RC522 共用 GPIO11/12，分别使用 GPIO13/21 片选，可共用总线。</text>
+<text x="95" y="2676" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#173044">指纹和摄像头型号未知；其他模块标注的条件也须满足后再供电，不能依据颜色猜插头针序。</text>
+<text x="95" y="2715" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#173044">先断电接线；独立供电的模块与 ESP32 共地。两个 USB 不等于可供电流翻倍。</text>
+</svg>

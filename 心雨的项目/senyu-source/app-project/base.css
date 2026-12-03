@@ -1,0 +1,35 @@
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+:root {
+ --background:#f1f5f3; --foreground:#203c30;
+ --surface:#ffffff; --surface-foreground:#203c30; --sidebar:#ffffff; --sidebar-foreground:#526b5d;
+ --card:#ffffff; --card-foreground:#203c30; --popup:#ffffff; --popup-foreground:#203c30;
+ --primary:#17684e; --primary-foreground:#ffffff; --secondary:#e7f0eb; --secondary-foreground:#28513f;
+ --accent:#e6f2eb; --accent-foreground:#17684e; --muted:#edf1ef; --muted-foreground:#738479;
+ --success:#247a51; --success-foreground:#ffffff; --error:#b34337; --error-foreground:#ffffff;
+ --warning:#9b641d; --warning-foreground:#ffffff; --info:#346987; --info-foreground:#ffffff; --info-hover:#2b5e7c; --info-active:#214e69;
+ --border:#dce6df;
+ --font-family-base:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+ --font-family-display:'PingFang SC','Microsoft YaHei',system-ui,sans-serif;
+ --font-family-monospace:ui-monospace,monospace; --font-family-cursive:serif;
+ --shadow:0 2px 8px #193d2c08; --shadow-md:0 5px 18px #193d2c0d; --shadow-lg:0 12px 40px #193d2c21; --shadow-focus:0 0 0 3px #17684e24;
+ --radius-sm:6px; --radius:10px; --radius-md:14px; --radius-lg:20px; --radius-full:999px;
+ --animation-duration-fast:120ms; --animation-duration-normal:200ms; --animation-duration-slow:350ms;
+ --chart-color-1:#17684e; --chart-color-2:#4b8d70; --chart-color-3:#80ae93; --chart-color-4:#abc5b5; --chart-color-5:#d3e0d6;
+}
+.dark {}

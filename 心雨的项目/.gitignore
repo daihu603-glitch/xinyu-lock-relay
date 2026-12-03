@@ -1,0 +1,4 @@
+/.build/
+/emulator-*.log
+/verification-local/
+/senyu-data/

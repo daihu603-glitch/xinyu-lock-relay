@@ -1,0 +1,11 @@
+appId: cn.xinyu.lock
+---
+- launchApp
+- assertVisible: "心雨智能门锁"
+- assertVisible: "搜索附近门锁"
+- tapOn: "凭据"
+- assertVisible: "管理员会话"
+- tapOn: "日志"
+- assertVisible: "访问与告警记录"
+- tapOn: "设备"
+- assertVisible: "密码开锁"

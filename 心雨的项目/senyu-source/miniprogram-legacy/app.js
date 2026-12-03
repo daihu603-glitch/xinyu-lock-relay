@@ -1,0 +1,1 @@
+App({globalData:{api:'https://muye-vet-care.m13320693653.chatgpt.site',medicines:[{id:'m1',name:'阿莫西林',unit:'g'},{id:'m2',name:'氟苯尼考',unit:'mL'},{id:'m3',name:'伊维菌素',unit:'mL'},{id:'m4',name:'维生素 C',unit:'mL'},{id:'m5',name:'葡萄糖注射液',unit:'mL'},{id:'m6',name:'电解多维',unit:'g'}]}})

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https:; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <title>森屿</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <button type="button" class="brand" data-action="go" data-to="home" aria-label="森屿首页">
+      <span class="brand-mark" aria-hidden="true">◭</span><span>森屿<small>兽医出诊</small></span>
+    </button>
+    <button type="button" class="status" data-action="settings" id="sync-status">本机模式</button>
+  </header>
+  <main id="screen"></main>
+  <nav id="nav" aria-label="功能导航"></nav>
+  <dialog id="dialog"></dialog>
+  <div id="message" role="status" aria-live="polite"></div>
+</body>
+</html>

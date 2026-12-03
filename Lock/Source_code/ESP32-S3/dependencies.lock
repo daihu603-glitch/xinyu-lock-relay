@@ -1,0 +1,38 @@
+dependencies:
+  abobija/rc522:
+    dependencies: []
+    source:
+      path: C:\Users\m1332\Desktop\xinyu\Lock\Source_code\ESP32-S3\managed_components\abobija__rc522
+      type: local
+    version: 4.0.1
+  espressif/esp_lvgl_port:
+    dependencies: []
+    source:
+      path: C:\Users\m1332\Desktop\xinyu\Lock\Source_code\ESP32-S3\managed_components\espressif__esp_lvgl_port
+      type: local
+    version: 2.9.0
+  espressif/servo:
+    dependencies: []
+    source:
+      path: C:\Users\m1332\Desktop\xinyu\Lock\Source_code\ESP32-S3\managed_components\espressif__servo
+      type: local
+    version: 1.0.0
+  idf:
+    source:
+      type: idf
+    version: 5.5.5
+  lvgl/lvgl:
+    dependencies: []
+    source:
+      path: C:\Users\m1332\Desktop\xinyu\Lock\Source_code\ESP32-S3\managed_components\lvgl__lvgl
+      type: local
+    version: 9.6.0~1
+direct_dependencies:
+- abobija/rc522
+- espressif/esp_lvgl_port
+- espressif/servo
+- idf
+- lvgl/lvgl
+manifest_hash: 1fb2aa9b49d0ad136b9f98de8ebd09e25636013f1646f6a0bb8bb5f84a992b25
+target: esp32s3
+version: 2.0.0

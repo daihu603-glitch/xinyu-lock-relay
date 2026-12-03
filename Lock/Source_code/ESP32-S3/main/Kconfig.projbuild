@@ -1,0 +1,112 @@
+menu "Smart Lock"
+
+    config LOCK_ADMIN_PIN
+        string "Administrator PIN"
+        default ""
+        help
+            Use a distinct PIN with 6 to 15 decimal digits.
+            An empty PIN disables access to the administrator menu.
+
+    config LOCK_PASSWORD
+        string "Keypad password"
+        default ""
+        help
+            Initial PIN for a fresh NVS installation. An empty value disables
+            PIN unlock until an administrator sets a PIN.
+
+    config LOCK_RFID_ALLOWED_UIDS
+        string "Authorized RFID card UIDs"
+        default ""
+        help
+            Enter comma-separated UIDs as hexadecimal strings without
+            spaces or prefixes. Each entry has 8, 14, or 20 hex digits.
+            Only used on the first boot with fresh NVS. An empty list rejects every card.
+
+    config LOCK_VIB_ACTIVE_LEVEL
+        int "Vibration sensor active level"
+        range 0 1
+        default 0
+
+    config LOCK_VIB_DEBOUNCE_MS
+        int "Vibration sensor debounce (ms)"
+        range 10 200
+        default 20
+
+    config LOCK_VIB_BURST_GAP_MS
+        int "Minimum gap between counted impacts (ms)"
+        range 100 1000
+        default 250
+
+    config LOCK_VIB_MEDIUM_COUNT
+        int "Medium alarm impact count"
+        range 2 5
+        default 3
+
+    config LOCK_VIB_SEVERE_COUNT
+        int "Severe alarm impact count"
+        range LOCK_VIB_MEDIUM_COUNT 10
+        default 5
+
+    config LOCK_VIB_SUSTAIN_MS
+        int "Severe alarm sustained activation (ms)"
+        range 500 4000
+        default 1500
+
+
+    config LOCK_SETUP_AP_SSID
+        string "Setup hotspot name"
+        default "xy"
+        help
+            Temporary setup hotspot broadcast by the lock. Use 1 to 32 bytes.
+
+    config LOCK_SETUP_AP_PASSWORD
+        string "Setup hotspot password"
+        default "45453968"
+        help
+            WPA2 password for the temporary setup hotspot. Use 8 to 63 bytes.
+
+    config LOCK_WIFI_SSID
+        string "Wi-Fi SSID (empty disables networking)"
+        default ""
+
+    config LOCK_WIFI_PASSWORD
+        string "Wi-Fi WPA2/WPA3 password"
+        default ""
+
+    config LOCK_LAN_TOKEN
+        string "LAN access token (64 lowercase hex characters)"
+        default ""
+        help
+            LAN requires a per-lock certificate and private key in LOCK_LAN_CERT_DIR.
+
+    config LOCK_RELAY_URL
+        string "Remote HTTPS relay origin (empty disables remote unlock)"
+        default ""
+        help
+            Use an HTTPS origin without a trailing slash and with a trusted certificate.
+
+    config LOCK_RELAY_TOKEN
+        string "Remote relay device token (64 lowercase hex characters)"
+        default ""
+
+    config LOCK_SNTP_SERVER
+        string "SNTP server for remote certificate validation"
+        default "ntp.aliyun.com"
+
+    config LOCK_DOOR_SENSOR
+        bool "Enable magnetic door contact"
+        default n
+
+    config LOCK_DOOR_GPIO
+        int "Door contact GPIO"
+        depends on LOCK_DOOR_SENSOR
+        range 0 48
+        default 4
+
+    config LOCK_DOOR_CLOSED_LEVEL
+        int "GPIO level when the door is closed"
+        depends on LOCK_DOOR_SENSOR
+        range 0 1
+        default 0
+
+endmenu

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2090" viewBox="0 0 1900 2090">
+<rect width="100%" height="100%" fill="#f1f6f9"/>
+<text x="65" y="35" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="52" font-weight="700" fill="#173044">44 针扩展板 · GPIO 定位与用途</text>
+<text x="65" y="112" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="400" fill="#526579">正面朝上，USB 朝下。根据用户图片的插座丝印绘制，实物逐项核对。</text>
+<rect x="665" y="185" width="560" height="1610" rx="16" fill="#173044" stroke="#173044" stroke-width="2"/>
+<rect x="785" y="270" width="320" height="370" rx="9" fill="#cbd7de" stroke="#cbd7de" stroke-width="2"/>
+<text x="810" y="370" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="700" fill="#173044">ESP32-S3</text>
+<text x="810" y="440" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="700" fill="#173044">N16R8</text>
+<text x="800" y="760" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="40" font-weight="700" fill="white">GPIO 引出</text>
+<text x="806" y="830" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="400" fill="white">3.3V 逻辑</text>
+<text x="810" y="930" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="400" fill="white">RST / BOOT</text>
+<rect x="760" y="1600" width="170" height="150" rx="16" fill="#8ca6b5" stroke="#8ca6b5" stroke-width="2"/>
+<rect x="970" y="1600" width="170" height="150" rx="16" fill="#8ca6b5" stroke="#8ca6b5" stroke-width="2"/>
+<text x="783" y="1650" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="37" font-weight="400" fill="#173044">USB</text>
+<text x="993" y="1650" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="37" font-weight="400" fill="#173044">USB</text>
+<rect x="622" y="215" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="219" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">3V3</text>
+<text x="65" y="219" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">3.3V 电源</text>
+<rect x="622" y="284" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="288" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">3V3</text>
+<text x="65" y="288" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">3.3V 电源</text>
+<rect x="622" y="353" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="357" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">RST</text>
+<text x="65" y="357" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">复位</text>
+<rect x="622" y="422" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="426" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO4</text>
+<text x="65" y="426" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">门磁（默认关闭）</text>
+<rect x="622" y="491" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="495" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO5</text>
+<text x="65" y="495" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">未使用；触摸宏未启用</text>
+<rect x="622" y="560" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="564" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO6</text>
+<text x="65" y="564" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">语音模块 RXD</text>
+<rect x="622" y="629" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="633" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO7</text>
+<text x="65" y="633" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">舵机 PWM</text>
+<rect x="622" y="698" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="702" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO15</text>
+<text x="65" y="702" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">指纹模块 RX</text>
+<rect x="622" y="767" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="771" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO16</text>
+<text x="65" y="771" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">指纹模块 TX</text>
+<rect x="622" y="836" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="840" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO17</text>
+<text x="65" y="840" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">RC522 RST</text>
+<rect x="622" y="905" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="909" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO18</text>
+<text x="65" y="909" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">RC522 MISO</text>
+<rect x="622" y="974" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="978" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO8</text>
+<text x="65" y="978" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">键盘 SDA</text>
+<rect x="622" y="1043" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1047" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO3</text>
+<text x="65" y="1047" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="622" y="1112" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO46</text>
+<text x="65" y="1116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="622" y="1181" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1185" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO9</text>
+<text x="65" y="1185" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD DC</text>
+<rect x="622" y="1250" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1254" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO10</text>
+<text x="65" y="1254" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD RST</text>
+<rect x="622" y="1319" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1323" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO11</text>
+<text x="65" y="1323" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD / RC522 MOSI</text>
+<rect x="622" y="1388" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1392" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO12</text>
+<text x="65" y="1392" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD / RC522 SCK</text>
+<rect x="622" y="1457" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1461" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO13</text>
+<text x="65" y="1461" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD CS</text>
+<rect x="622" y="1526" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1530" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO14</text>
+<text x="65" y="1530" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">LCD 背光控制</text>
+<rect x="622" y="1595" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1599" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">5V</text>
+<text x="65" y="1599" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">5V 电源</text>
+<rect x="622" y="1664" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="505" y="1668" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">GND</text>
+<text x="65" y="1668" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">公共地</text>
+<rect x="1240" y="215" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="219" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">GND</text>
+<text x="1445" y="219" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">公共地</text>
+<rect x="1240" y="284" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="288" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">TX</text>
+<text x="1445" y="288" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="353" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="357" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">RX</text>
+<text x="1445" y="357" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="422" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="426" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO1</text>
+<text x="1445" y="426" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">人脸模块 TX</text>
+<rect x="1240" y="491" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="495" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO2</text>
+<text x="1445" y="495" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">人脸模块 RX</text>
+<rect x="1240" y="560" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="564" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO42</text>
+<text x="1445" y="564" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">语音模块 TXD</text>
+<rect x="1240" y="629" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="633" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO41</text>
+<text x="1445" y="633" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">键盘 SCL</text>
+<rect x="1240" y="698" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="702" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO40</text>
+<text x="1445" y="702" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">蜂鸣器驱动 IN</text>
+<rect x="1240" y="767" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="771" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO39</text>
+<text x="1445" y="771" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">震动 DO</text>
+<rect x="1240" y="836" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="840" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO38</text>
+<text x="1445" y="840" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="905" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="909" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#ae560b">IO37</text>
+<text x="1445" y="909" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#ae560b">板内存储占用，勿接</text>
+<rect x="1240" y="974" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="978" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#ae560b">IO36</text>
+<text x="1445" y="978" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#ae560b">板内存储占用，勿接</text>
+<rect x="1240" y="1043" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1047" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#ae560b">IO35</text>
+<text x="1445" y="1047" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#ae560b">板内存储占用，勿接</text>
+<rect x="1240" y="1112" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO0</text>
+<text x="1445" y="1116" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="1181" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1185" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO45</text>
+<text x="1445" y="1185" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="1250" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1254" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO48</text>
+<text x="1445" y="1254" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="1319" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1323" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#526579">IO47</text>
+<text x="1445" y="1323" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#526579">本项目不使用</text>
+<rect x="1240" y="1388" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1392" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">IO21</text>
+<text x="1445" y="1392" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">RC522 CS</text>
+<rect x="1240" y="1457" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1461" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#ae560b">IO20</text>
+<text x="1445" y="1461" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#ae560b">原生 USB D+（保留）</text>
+<rect x="1240" y="1526" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1530" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#ae560b">IO19</text>
+<text x="1445" y="1530" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#ae560b">原生 USB D−（保留）</text>
+<rect x="1240" y="1595" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1599" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">GND</text>
+<text x="1445" y="1599" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">公共地</text>
+<rect x="1240" y="1664" width="38" height="38" rx="3" fill="#ead070" stroke="#ead070" stroke-width="2"/>
+<text x="1295" y="1668" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#087e83">GND</text>
+<text x="1445" y="1668" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#087e83">公共地</text>
+<rect x="65" y="1840" width="1765" height="190" rx="16" fill="#fff2df" stroke="#fff2df" stroke-width="2"/>
+<text x="90" y="1860" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">按 GPIO 名称接线；图中 IO15 就是源码 GPIO15，不是插座“第15针”。</text>
+<text x="90" y="1899" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">各 S / V / G 排针以丝印为准；红色电源列不能一概当作 5V。</text>
+<text x="90" y="1938" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">指纹与人脸的 RX/TX 为模块端名称，与 ESP32 交叉连接。</text>
+<text x="90" y="1977" dominant-baseline="text-before-edge" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#173044">扩展板仅引出/分配接口；不增加指纹、人脸识别能力，也不保证解决欠压。</text>
+</svg>

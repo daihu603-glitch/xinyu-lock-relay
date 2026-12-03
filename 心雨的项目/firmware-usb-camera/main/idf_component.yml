@@ -1,0 +1,9 @@
+dependencies:
+  idf: ">=5.5.0"
+  abobija/rc522: "^4.0.1"
+  espressif/servo: "^1.0.0"
+  lvgl/lvgl: "^9.6.0"
+  espressif/esp_lvgl_port: "^2.9.0"
+  espressif/usb_host_uvc: "==2.6.0"
+  espressif/human_face_recognition: "==0.3.4"
+  espressif/human_face_detect: "==0.5.3"

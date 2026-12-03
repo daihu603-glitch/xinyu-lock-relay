@@ -1,0 +1,134 @@
+{
+  "platform": "esp32s3",
+  "variant": "esp32s3",
+  "module": "WROOM",
+  "wifi_enabled": true,
+  "pins": [
+    {
+      "gpio": 12,
+      "function": "LCD_SCLK",
+      "protocol_bus": "spi",
+      "direction": "output"
+    },
+    {
+      "gpio": 11,
+      "function": "LCD_MOSI",
+      "protocol_bus": "spi",
+      "direction": "output"
+    },
+    {
+      "gpio": 18,
+      "function": "LCD_MISO",
+      "protocol_bus": "spi",
+      "direction": "input"
+    },
+    {
+      "gpio": 13,
+      "function": "LCD_CS",
+      "protocol_bus": "spi",
+      "direction": "output"
+    },
+    {
+      "gpio": 9,
+      "function": "LCD_DC",
+      "protocol_bus": "gpio",
+      "direction": "output"
+    },
+    {
+      "gpio": 10,
+      "function": "LCD_RST",
+      "protocol_bus": "gpio",
+      "direction": "output"
+    },
+    {
+      "gpio": 14,
+      "function": "LCD_BLK",
+      "protocol_bus": "gpio",
+      "direction": "output"
+    },
+    {
+      "gpio": 21,
+      "function": "RFID_CS",
+      "protocol_bus": "spi",
+      "direction": "output"
+    },
+    {
+      "gpio": 17,
+      "function": "RFID_RST",
+      "protocol_bus": "gpio",
+      "direction": "output"
+    },
+    {
+      "gpio": 15,
+      "function": "FP_TX",
+      "protocol_bus": "uart",
+      "direction": "output"
+    },
+    {
+      "gpio": 16,
+      "function": "FP_RX",
+      "protocol_bus": "uart",
+      "direction": "input"
+    },
+    {
+      "gpio": 2,
+      "function": "FM_TX",
+      "protocol_bus": "uart",
+      "direction": "output"
+    },
+    {
+      "gpio": 1,
+      "function": "FM_RX",
+      "protocol_bus": "uart",
+      "direction": "input"
+    },
+    {
+      "gpio": 6,
+      "function": "TTS_TX",
+      "protocol_bus": "uart",
+      "direction": "output"
+    },
+    {
+      "gpio": 42,
+      "function": "TTS_RX",
+      "protocol_bus": "uart",
+      "direction": "input"
+    },
+    {
+      "gpio": 8,
+      "function": "KEY_I2C_SDA",
+      "protocol_bus": "i2c",
+      "direction": "inout"
+    },
+    {
+      "gpio": 41,
+      "function": "KEY_I2C_SCL",
+      "protocol_bus": "i2c",
+      "direction": "output"
+    },
+    {
+      "gpio": 7,
+      "function": "SERVO_GPIO",
+      "protocol_bus": "pwm",
+      "direction": "output"
+    },
+    {
+      "gpio": 40,
+      "function": "BUZZER_GPIO",
+      "protocol_bus": "pwm",
+      "direction": "output"
+    },
+    {
+      "gpio": 39,
+      "function": "VIBRATION_GPIO",
+      "protocol_bus": "gpio",
+      "direction": "input"
+    },
+    {
+      "gpio": 4,
+      "function": "OPTIONAL_DOOR_CONTACT",
+      "protocol_bus": "gpio",
+      "direction": "input"
+    }
+  ]
+}
